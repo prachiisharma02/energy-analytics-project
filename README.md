@@ -1,7 +1,4 @@
 # energy-analytics-project
-For Code-Inspector testing
-
-# Energy Analytics Platform
 
 ## Overview
 
